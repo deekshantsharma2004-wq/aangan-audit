@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Admin — AANGAN</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="AANGAN store admin — orders, catalogue, prices and settings for the shop owner.">
+<meta property="og:title" content="Admin — AANGAN">
+<meta property="og:description" content="AANGAN store admin — orders, catalogue, prices and settings for the shop owner.">
+<meta property="og:image" content="https://aangan-store-v2.vercel.app/img/brand/og-image.jpg">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://aangan-store-v2.vercel.app/admin">
+<link rel="preload" href="/assets/fonts/inter-normal-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fraunces-normal-600-900.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/styles.css">
+<style>
+  /* Admin restyle only — "Deep Green Courtyard" palette; all logic lives in admin.js (unchanged). */
+  body{background:#16382A;color:#FAF6EE} #app .panel a{color:var(--green-2)}
+  .adminnav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+  .adminnav button{border:1px solid var(--gold);background:transparent;color:var(--ivory);border-radius:999px;padding:10px 16px;cursor:pointer;font:inherit;font-size:.9rem;min-height:44px;transition:transform var(--dur) var(--ease),background var(--dur) var(--ease)}
+  .adminnav button:active{transform:scale(.97)}
+  .adminnav button.on{background:var(--ivory);color:var(--green-2);border-color:var(--ivory)}
+  /* Phase 1 H2+M4 fix (2026-12-05): tables always sit on a paper surface
+     (they used to render dark ink straight on the dark-green body —
+     unreadable), and the wrap is capped at 100% so it scrolls sideways
+     on phones instead of pushing the page wide. */
+  .adm-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;background:var(--paper);border-radius:12px;padding:4px 8px}
+  .adm-wrap table.adm{min-width:640px}
+  /* Login heading lives inside a light panel: #app h1 (ivory, for the dark
+     shell header) must not win there — ivory on paper was ~1:1. */
+  #app .panel h1{color:var(--green-2)}
+  /* Links outside panels (Sign out) sit on the dark body: ivory, not the
+     site-wide green-2. Panel links keep green-2 via the rule above. */
+  #app a{color:var(--ivory);text-decoration:underline;text-underline-offset:2px}
+  #app .drawer a{color:var(--green-2)}
+  table.adm{width:100%;border-collapse:collapse;font-size:.88rem;color:var(--ink)}
+  table.adm th,table.adm td{border-bottom:1px solid var(--tot-line);padding:8px;text-align:left;vertical-align:top}
+  table.adm th{color:var(--muted);font-weight:600}
+  .kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+  .kpi .panel{margin:0}.kpi b{font-size:1.35rem}
+  select,input[type=text],input[type=number],textarea{font:inherit}
+  .drawer{background:var(--ivory-2);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:12px;color:var(--ink)}
+  .tag{display:inline-block;background:var(--ivory-2);border:1px solid var(--gold);color:var(--green-2);border-radius:999px;padding:2px 10px;font-size:.78rem;margin-right:4px}
+  .warn{background:var(--ivory-2);border:1px solid var(--gold);border-radius:12px;padding:10px 12px;color:var(--ink)}
+  #app h1{color:var(--ivory)}
+  .panel h1,.drawer h3,.drawer h4{color:var(--green-2)}
+</style><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"></head>
+<body><noscript><div style="margin:16px;padding:14px 16px;border:1px solid #B08D4C;border-radius:14px;background:#FAF6EE;color:#1E2B23;font-family:sans-serif;line-height:1.8;font-size:15px"><b>JavaScript is off.</b> The AANGAN admin needs JavaScript — please turn it on.</div></noscript><main class="wrap"><div id="app" style="margin-top:24px"><p>Loading…</p></div></main>
+<script src="/assets/admin.js"></script>
+</body></html>

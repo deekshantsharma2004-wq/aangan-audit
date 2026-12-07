@@ -1,0 +1,19 @@
+# R9: dead font files — kept in the repo, excluded from deploys.
+# Tiro + Great Vibes have no @font-face and no usage anywhere (removed in
+# the complete-edit cleanup); shipping them cost ~244KB per deploy.
+assets/fonts/tiro-normal-400.woff2
+assets/fonts/tiro-italic-400.woff2
+assets/fonts/greatvibes-normal-400.woff2
+
+# R11: dead brand assets — zero references in HTML/JS/CSS (verified by grep
+# 2026-11-30); kept in the repo, excluded from deploys (~170KB saved).
+img/brand/friend-badal.webp
+img/brand/friend-blue.webp
+img/brand/friend-chandan.webp
+img/brand/logo-lockup.webp
+# R11: mascot "playing" video + its poster — unreferenced anywhere in code
+# (the site uses wave + thumbsup only); 1.7MB video stays in the repo until
+# the GitHub deploy route can carry originals. poster-thumbsup.jpg IS used
+# now (cart.html video poster) and ships.
+img/brand/mascot-playing.mp4
+img/brand/poster-playing.jpg

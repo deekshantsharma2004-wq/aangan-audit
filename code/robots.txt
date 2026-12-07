@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /account
+Disallow: /track
+Disallow: /cart
+Disallow: /api/
+
+Sitemap: https://aangan-store-v2.vercel.app/sitemap.xml

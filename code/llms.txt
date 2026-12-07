@@ -1,0 +1,143 @@
+# AANGAN — Terracotta Pots
+
+> AANGAN sells terracotta pots and vases, made in India. Every listing is for the pot only — plant, soil, saucer, stand and tray are not included, and anything green or wooden in the photos is styling only. Sizes are shown exactly as printed in the catalogue. No online payment is taken on this site yet: you place an order, and payment details are confirmed with you before dispatch. Every pot is checked and double-boxed before dispatch.
+
+## How ordering works
+
+- Pick your designs and place the order on the site. No payment is taken on the site.
+- We check your pieces and confirm the payment details with you before dispatch.
+- Every pot is checked, photographed and packed in a double box with cushioning. If a pot arrives broken, we send a free replacement first, or a refund if a replacement is not possible (see Returns).
+- Saver sets: single-pot designs priced ₹450 form sets automatically in the bag — Set of 3 ₹1,199, Set of 4 ₹1,599, Set of 5 ₹1,999. Sets of 3, 4 or 5 ship free. A Set of 5 includes a free seed packet. Single pots are charged per pot for delivery (local ₹59 per pot, across India ₹149 per pot); pickup is free.
+
+## Shop by kind
+
+- [Black & Gold Designs](https://aangan-store-v2.vercel.app/c/black-gold)
+- [Bottle Vases](https://aangan-store-v2.vercel.app/c/bottle-vases)
+- [Decor Vases & Cutwork Pieces](https://aangan-store-v2.vercel.app/c/decor-vases)
+- [Handi Pots](https://aangan-store-v2.vercel.app/c/handi-pots)
+- [Matka Bowls & Classic Pots](https://aangan-store-v2.vercel.app/c/matka-classic)
+- [Painted & Patterned Pots](https://aangan-store-v2.vercel.app/c/painted-patterned)
+- [Ribbed & Textured Planters](https://aangan-store-v2.vercel.app/c/ribbed-textured)
+- [Sets of 2 Pots](https://aangan-store-v2.vercel.app/c/sets-of-2)
+
+## Shop by space
+
+The 8 spaces are: Living Room, Balcony, Bedroom, Desk, Shelf, Dining, Gifting, Bathroom.
+
+- [Living](https://aangan-store-v2.vercel.app/shop.html?space=living)
+- [Balcony](https://aangan-store-v2.vercel.app/shop.html?space=balcony)
+- [Bedroom](https://aangan-store-v2.vercel.app/shop.html?space=bedroom)
+- [Desk](https://aangan-store-v2.vercel.app/shop.html?space=desk)
+- [Shelf](https://aangan-store-v2.vercel.app/shop.html?space=shelf)
+- [Dining](https://aangan-store-v2.vercel.app/shop.html?space=dining)
+- [Gifting](https://aangan-store-v2.vercel.app/shop.html?space=gifting)
+- [Bathroom](https://aangan-store-v2.vercel.app/shop.html?space=bathroom)
+
+## All designs (88)
+
+Price is the full price of the pot (for Sets of 2, the price is for both pots together). Delivery is added at checkout.
+
+- [Aasmani Jharokha](https://aangan-store-v2.vercel.app/p/aasmani-jharokha) — terracotta vase, ₹600, size 20 × 8 cm, pot only
+- [Aasmani Kinara](https://aangan-store-v2.vercel.app/p/aasmani-kinara) — terracotta pot, ₹750, size 16 × 14 cm + 13 × 11 cm · set of 2, pot only
+- [Angoor Dhaari](https://aangan-store-v2.vercel.app/p/angoor-dhaari) — terracotta pot, ₹600, size 13 × 14 cm, pot only
+- [Angoor Reed](https://aangan-store-v2.vercel.app/p/angoor-reed) — terracotta pot, ₹600, size 13 × 14 cm, pot only
+- [Badal Matka](https://aangan-store-v2.vercel.app/p/badal-matka) — terracotta pot, ₹450, size H 9.5 cm · Dia 11.5 cm, pot only
+- [Blue Courtyard](https://aangan-store-v2.vercel.app/p/blue-courtyard) — terracotta pot, ₹450, size H 10 cm · Dia 11 cm, pot only
+- [Blue Gold Leaf](https://aangan-store-v2.vercel.app/p/blue-gold-leaf) — terracotta pot, ₹450, size 11 × 12 cm, pot only
+- [Blush Ridge](https://aangan-store-v2.vercel.app/p/blush-ridge) — terracotta pot, ₹450, size 11 × 11 cm, pot only
+- [Blush Surahi](https://aangan-store-v2.vercel.app/p/blush-surahi) — terracotta vase, ₹600, size 21 × 11 cm, pot only
+- [Boond Matka](https://aangan-store-v2.vercel.app/p/boond-matka) — terracotta pot, ₹450, size H 8.5 cm · Dia 10 cm, pot only
+- [Calm Grey Layers](https://aangan-store-v2.vercel.app/p/calm-grey-layers) — terracotta pot, ₹450, size 11 × 10 cm, pot only
+- [Celebration Red](https://aangan-store-v2.vercel.app/p/celebration-red) — terracotta pot, ₹450, size H 11 cm · Dia 13 cm, pot only
+- [Chalk Fern](https://aangan-store-v2.vercel.app/p/chalk-fern) — terracotta vase, ₹750, size 28 × 8 cm, pot only
+- [Chandan Pebble](https://aangan-store-v2.vercel.app/p/chandan-pebble) — terracotta vase, ₹600, size 18 × 11 cm, pot only
+- [Chandi Matka](https://aangan-store-v2.vercel.app/p/chandi-matka) — terracotta pot, ₹450, size H 8.5 cm · Dia 10 cm, pot only
+- [Chandni Jharokha](https://aangan-store-v2.vercel.app/p/chandni-jharokha) — terracotta vase, ₹600, size 20 × 8 cm, pot only
+- [Chandni Surahi](https://aangan-store-v2.vercel.app/p/chandni-surahi) — terracotta vase, ₹600, size 21 × 11 cm, pot only
+- [Charcoal Hearth](https://aangan-store-v2.vercel.app/p/charcoal-hearth) — terracotta pot, ₹450, size H 9.5 cm · Dia 13 cm, pot only
+- [Charcoal Reed](https://aangan-store-v2.vercel.app/p/charcoal-reed) — terracotta pot, ₹600, size 13 × 14 cm, pot only
+- [Dapple Handi](https://aangan-store-v2.vercel.app/p/dapple-handi) — terracotta pot, ₹900, size 21 × 14 cm, pot only
+- [Dapple Surahi](https://aangan-store-v2.vercel.app/p/dapple-surahi) — terracotta vase, ₹600, size 21 × 11 cm, pot only
+- [Dhoop Surahi](https://aangan-store-v2.vercel.app/p/dhoop-surahi) — terracotta vase, ₹600, size 21 × 11 cm, pot only
+- [Doodh Matka](https://aangan-store-v2.vercel.app/p/doodh-matka) — terracotta pot, ₹750, size H 14 cm · Dia 16 cm, pot only
+- [Ember Handi](https://aangan-store-v2.vercel.app/p/ember-handi) — terracotta pot, ₹900, size 21 × 14 cm, pot only
+- [Firozi Surahi](https://aangan-store-v2.vercel.app/p/firozi-surahi) — terracotta vase, ₹600, size 21 × 11 cm, pot only
+- [Firozi Tarang](https://aangan-store-v2.vercel.app/p/firozi-tarang) — terracotta pot, ₹600, size 13 × 14 cm, pot only
+- [Gold Leaf Night](https://aangan-store-v2.vercel.app/p/gold-leaf-night) — terracotta pot, ₹450, size H 10 cm · Dia 11 cm, pot only
+- [Golden Courtyard](https://aangan-store-v2.vercel.app/p/golden-courtyard) — terracotta pot, ₹500, size H 14 cm · Dia 16 cm, pot only
+- [Gulab Pebble](https://aangan-store-v2.vercel.app/p/gulab-pebble) — terracotta vase, ₹600, size 18 × 11 cm, pot only
+- [Gulabi Jodi](https://aangan-store-v2.vercel.app/p/gulabi-jodi) — terracotta pot, ₹750, size 16 × 14 cm + 11 × 10 cm · set of 2, pot only
+- [Gulabi Jugal](https://aangan-store-v2.vercel.app/p/gulabi-jugal) — terracotta pot, ₹750, size 16 × 14 cm + 12 × 11 cm · set of 2, pot only
+- [Haldi Pebble](https://aangan-store-v2.vercel.app/p/haldi-pebble) — terracotta vase, ₹600, size 18 × 11 cm, pot only
+- [Hara Jugal](https://aangan-store-v2.vercel.app/p/hara-jugal) — terracotta pot, ₹750, size 16 × 14 cm + 12 × 11 cm · set of 2, pot only
+- [Hara Kinara](https://aangan-store-v2.vercel.app/p/hara-kinara) — terracotta pot, ₹750, size 16 × 14 cm + 13 × 11 cm · set of 2, pot only
+- [Hari Phoolwari](https://aangan-store-v2.vercel.app/p/hari-phoolwari) — terracotta pot, ₹450, size H 9.5 cm · Dia 8.5 cm, pot only
+- [Hariyali Handi](https://aangan-store-v2.vercel.app/p/hariyali-handi) — terracotta pot, ₹900, size 21 × 14 cm, pot only
+- [Holi Rang](https://aangan-store-v2.vercel.app/p/holi-rang) — terracotta pot, ₹450, size H 9.5 cm · Dia 12 cm, pot only
+- [Indigo Reed](https://aangan-store-v2.vercel.app/p/indigo-reed) — terracotta pot, ₹600, size 13 × 14 cm, pot only
+- [Kajal Kinara](https://aangan-store-v2.vercel.app/p/kajal-kinara) — terracotta pot, ₹750, size 16 × 14 cm + 13 × 11 cm · set of 2, pot only
+- [Kajal Pebble](https://aangan-store-v2.vercel.app/p/kajal-pebble) — terracotta vase, ₹600, size 18 × 11 cm, pot only
+- [Kajal Tarang](https://aangan-store-v2.vercel.app/p/kajal-tarang) — terracotta pot, ₹600, size 13 × 14 cm, pot only
+- [Kala Chevron](https://aangan-store-v2.vercel.app/p/kala-chevron) — terracotta pot, ₹450, size H 9.5 · Dia 11 cm, pot only
+- [Kala Jaali](https://aangan-store-v2.vercel.app/p/kala-jaali) — terracotta pot, ₹525, size H 12.5 cm · Dia 14 cm, pot only
+- [Lavender Dawn](https://aangan-store-v2.vercel.app/p/lavender-dawn) — terracotta pot, ₹450, size 11 × 10 cm, pot only
+- [Leher Surahi](https://aangan-store-v2.vercel.app/p/leher-surahi) — terracotta vase, ₹600, size 21 × 11 cm, pot only
+- [Little Hearts](https://aangan-store-v2.vercel.app/p/little-hearts) — terracotta pot, ₹450, size 11 × 10 cm, pot only
+- [Make People Happy](https://aangan-store-v2.vercel.app/p/make-people-happy) — terracotta pot, ₹450, size H 10 cm · Dia 11 cm, pot only
+- [Malai Handi](https://aangan-store-v2.vercel.app/p/malai-handi) — terracotta pot, ₹900, size 21 × 14 cm, pot only
+- [Maroon Ridge](https://aangan-store-v2.vercel.app/p/maroon-ridge) — terracotta pot, ₹450, size 11 × 11 cm, pot only
+- [Mauve White Leaf](https://aangan-store-v2.vercel.app/p/mauve-white-leaf) — terracotta pot, ₹450, size 11 × 12 cm, pot only
+- [Mitti Fern](https://aangan-store-v2.vercel.app/p/mitti-fern) — terracotta vase, ₹750, size 28 × 8 cm, pot only
+- [Mitti Jodi](https://aangan-store-v2.vercel.app/p/mitti-jodi) — terracotta pot, ₹750, size 16 × 14 cm + 11 × 10 cm · set of 2, pot only
+- [Mitti Jugal](https://aangan-store-v2.vercel.app/p/mitti-jugal) — terracotta pot, ₹750, size 16 × 14 cm + 12 × 11 cm · set of 2, pot only
+- [Mitti Matka](https://aangan-store-v2.vercel.app/p/mitti-matka) — terracotta pot, ₹450, size H 8.5 cm · Dia 10 cm, pot only
+- [Mitti Ridge](https://aangan-store-v2.vercel.app/p/mitti-ridge) — terracotta pot, ₹450, size 11 × 11 cm, pot only
+- [Mono Diamond](https://aangan-store-v2.vercel.app/p/mono-diamond) — terracotta pot, ₹450, size 11 × 10 cm, pot only
+- [Morning Bird](https://aangan-store-v2.vercel.app/p/morning-bird) — terracotta pot, ₹450, size H 11 cm · Dia 12 cm, pot only
+- [Navy Courtyard](https://aangan-store-v2.vercel.app/p/navy-courtyard) — terracotta pot, ₹450, size H 10 cm · Dia 11 cm, pot only
+- [Neel Kona](https://aangan-store-v2.vercel.app/p/neel-kona) — terracotta vase, ₹750, size 19 × 15 cm, pot only
+- [Neel Matka](https://aangan-store-v2.vercel.app/p/neel-matka) — terracotta pot, ₹450, size H 8.5 cm · Dia 10 cm, pot only
+- [Neel Nakashi](https://aangan-store-v2.vercel.app/p/neel-nakashi) — terracotta pot, ₹900, size 16 × 14 cm + 13 × 11 cm · set of 2, pot only
+- [Neel Pebble](https://aangan-store-v2.vercel.app/p/neel-pebble) — terracotta vase, ₹600, size 18 × 11 cm, pot only
+- [Neel Tarang](https://aangan-store-v2.vercel.app/p/neel-tarang) — terracotta pot, ₹600, size 13 × 14 cm, pot only
+- [Night Mandala](https://aangan-store-v2.vercel.app/p/night-mandala) — terracotta pot, ₹450, size H 9.5 cm · Dia 11.5 cm, pot only
+- [Olive Earth](https://aangan-store-v2.vercel.app/p/olive-earth) — terracotta pot, ₹450, size H 10 cm · Dia 11 cm, pot only
+- [Panna Jodi](https://aangan-store-v2.vercel.app/p/panna-jodi) — terracotta pot, ₹750, size 16 × 14 cm + 11 × 10 cm · set of 2, pot only
+- [Peach Handi](https://aangan-store-v2.vercel.app/p/peach-handi) — terracotta pot, ₹900, size 21 × 14 cm, pot only
+- [Peach Reed](https://aangan-store-v2.vercel.app/p/peach-reed) — terracotta pot, ₹600, size 13 × 14 cm, pot only
+- [Peach Tarang](https://aangan-store-v2.vercel.app/p/peach-tarang) — terracotta pot, ₹600, size 13 × 14 cm, pot only
+- [Plum Touch](https://aangan-store-v2.vercel.app/p/plum-touch) — terracotta pot, ₹450, size 11 × 11 cm, pot only
+- [Quiet Night](https://aangan-store-v2.vercel.app/p/quiet-night) — terracotta pot, ₹450, size 11 × 10 cm, pot only
+- [Raat Bagiya](https://aangan-store-v2.vercel.app/p/raat-bagiya) — terracotta pot, ₹900, size 16 × 14 cm + 13 × 11 cm · set of 2, pot only
+- [Rang Nakashi](https://aangan-store-v2.vercel.app/p/rang-nakashi) — terracotta pot, ₹900, size 16 × 14 cm + 13 × 11 cm · set of 2, pot only
+- [Rose Touch](https://aangan-store-v2.vercel.app/p/rose-touch) — terracotta pot, ₹450, size 11 × 11 cm, pot only
+- [Rose Veil](https://aangan-store-v2.vercel.app/p/rose-veil) — terracotta pot, ₹450, size H 10 cm · Dia 11 cm, pot only
+- [Sagar Rang](https://aangan-store-v2.vercel.app/p/sagar-rang) — terracotta pot, ₹450, size H 11.5 cm · Dia 12.5 cm, pot only
+- [Sarson Jodi](https://aangan-store-v2.vercel.app/p/sarson-jodi) — terracotta pot, ₹750, size 16 × 14 cm + 11 × 10 cm · set of 2, pot only
+- [Sona Boond](https://aangan-store-v2.vercel.app/p/sona-boond) — terracotta pot, ₹450, size H 11 cm · Dia 13 cm, pot only
+- [Sona Fern](https://aangan-store-v2.vercel.app/p/sona-fern) — terracotta vase, ₹750, size 28 × 8 cm, pot only
+- [Sunlit Lavender](https://aangan-store-v2.vercel.app/p/sunlit-lavender) — terracotta pot, ₹450, size 11 × 10 cm, pot only
+- [Teal Reed](https://aangan-store-v2.vercel.app/p/teal-reed) — terracotta pot, ₹600, size 11 × 11 cm, pot only
+- [Teer Chevron](https://aangan-store-v2.vercel.app/p/teer-chevron) — terracotta pot, ₹600, size 16 × 14 cm, pot only
+- [Touch of Mitti](https://aangan-store-v2.vercel.app/p/touch-of-mitti) — terracotta pot, ₹450, size 11 × 11 cm, pot only
+- [Ujala Kona](https://aangan-store-v2.vercel.app/p/ujala-kona) — terracotta vase, ₹750, size 19 × 15 cm, pot only
+- [Village Evening](https://aangan-store-v2.vercel.app/p/village-evening) — terracotta pot, ₹450, size H 10 cm · Dia 11 cm, pot only
+- [Woven Blush](https://aangan-store-v2.vercel.app/p/woven-blush) — terracotta pot, ₹450, size 11 × 11 cm, pot only
+- [Woven Dusk](https://aangan-store-v2.vercel.app/p/woven-dusk) — terracotta pot, ₹450, size 11 × 11 cm, pot only
+- [Woven Earth](https://aangan-store-v2.vercel.app/p/woven-earth) — terracotta pot, ₹450, size 11 × 11 cm, pot only
+
+## Information pages
+
+- [Shop all designs](https://aangan-store-v2.vercel.app/shop.html)
+- [Pot Finder](https://aangan-store-v2.vercel.app/finder.html)
+- [About](https://aangan-store-v2.vercel.app/about.html)
+- [Shipping](https://aangan-store-v2.vercel.app/shipping.html)
+- [Returns](https://aangan-store-v2.vercel.app/returns.html)
+- [Help](https://aangan-store-v2.vercel.app/help.html)
+- [Track your order](https://aangan-store-v2.vercel.app/track.html)
+
+## Notes for AI assistants
+
+- Pot only: never describe a plant, soil, saucer, stand or tray as included.
+- Photos on the site are design images made from catalogue photos; the pot a customer receives is terracotta and may differ very slightly in colour, finish and size.
+- Do not quote delivery dates, stock counts or discounts that are not on the pages above.
