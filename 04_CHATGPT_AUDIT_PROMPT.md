@@ -1,12 +1,16 @@
 # ChatGPT Audit Prompt — AANGAN (paste this with the pack links)
 
-You are auditing AANGAN, a premium Indian terracotta-pots e-commerce website (live: https://aangan-store-v2.vercel.app). I cannot send you photos directly, so this Google Drive pack is your eyes. Audit ONLY from the evidence in the pack + the live site if you can open it. Do not invent facts; mark anything you cannot verify as UNVERIFIED.
+You are auditing AANGAN, a premium Indian terracotta-pots e-commerce website (live: https://aangan-store-v2.vercel.app). This GitHub repo is your evidence pack. Audit ONLY from the evidence in the repo + the live site if you can open it. Do not invent facts; mark anything you cannot verify as UNVERIFIED.
 
 **Start here, in this order:**
-1. `01_PROJECT_OVERVIEW.md` — what the project is, exact live state, what is NOT live, rules, architecture, features.
-2. `02_SCREENSHOTS_ALL.zip` — every page at phone (393px) and laptop (1280px). Read `CAPTIONS.md` inside first; it explains what each screen shows.
-3. `03_CODE.zip` — the exact live code (commit 57adb51). No secrets inside (env names only, in `.env.example`).
-4. `05_DOCS.zip` — Master Plan, Requirements Master (105 requirements), Rule Book, Design Tokens, Team System, and the 2026-12-06 frontend + backend audit reports.
+1. `05_STATUS_2026-12-10.md` — true current status (supersedes older status lines): mega round complete but NOT deployed, payment KYC pending, pending founder decisions, known gaps.
+2. `00_AIM_GOAL_AND_OPERATIONS.md` — aim/goal, operations, roadmap.
+3. `01_PROJECT_OVERVIEW.md` — architecture, features, rules, tests (status lines superseded by file 05).
+4. `02_PRODUCTS_88.md` — all 88 products, 8 categories, real prices, photo file list. Seed source: `code/db/seed/catalogue.json` + `price_config.json`.
+5. `03_DIRECTION_BRAND_AND_RULES.md` — final design direction (built design is final), brand, Saathi, non-negotiable rules.
+6. `screenshots/` — 44 screenshots, phone (393px) + laptop (1280px); read `screenshots/CAPTIONS.md` first. README has the captioned gallery.
+7. `code/` — live site source text files (commit 57adb51), no secrets (env names only in `.env.example`). Binary product photos (511) are NOT in the repo yet — mark photo-level findings you cannot evidence as UNVERIFIED.
+8. `docs/` — Master Plan, Requirements Master, Rule Book, Design Tokens, Team System, 2026-12-06 frontend + backend audit reports.
 
 **Audit as a team of 5 experts and give findings per expert, each with severity (P0/P1/P2) and evidence (screenshot filename or code file:line):**
 
@@ -28,7 +32,7 @@ You are auditing AANGAN, a premium Indian terracotta-pots e-commerce website (li
 **Output format:**
 - A short verdict per expert (2–3 lines).
 - Findings table: severity | page/file | problem | evidence | suggested fix.
-- A separate list: "Already fixed in the running mega round (do not re-report)" — cross-check against the 2026-12-06 audit reports in `05_DOCS.zip` and the overview §3/§7.
+- A separate list: "Already fixed in the completed-but-not-deployed mega round (do not re-report as live bugs; flag deploy risk instead)" — cross-check against `05_STATUS_2026-12-10.md`, the 2026-12-06 audit reports in `docs/`, and the overview §3/§7.
 - A separate list: "Could not verify from the pack" (e.g., real payment, real WhatsApp sending, real-device Safari behaviour).
 - End with: the top 5 changes you would make first, in order, with one-line reasons.
 

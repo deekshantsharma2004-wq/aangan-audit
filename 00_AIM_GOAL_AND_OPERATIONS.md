@@ -1,5 +1,7 @@
 # AANGAN — Aim, Goal & Operations
 
+> **Status update 2026-12-10:** see `05_STATUS_2026-12-10.md` — it supersedes status lines below (mega round is now complete but not deployed; payment KYC still pending). Products: `02_PRODUCTS_88.md`. Direction/rules: `03_DIRECTION_BRAND_AND_RULES.md`.
+
 **Read this file first.** It explains what Aangan is trying to achieve, what it sells, how it is built and sold, how it will be operated day to day, and what is still pending. Everything here comes from the project's own source documents (Master Plan, Requirements Master, Rule Book, Project Overview — all in this repo). Nothing is invented.
 
 ---
